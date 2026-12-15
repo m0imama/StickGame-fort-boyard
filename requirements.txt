@@ -1,0 +1,2 @@
+pygame; sys_platform == "win32"
+pygame-ce==2.5.8; sys_platform == "linux"
